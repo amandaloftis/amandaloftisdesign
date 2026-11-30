@@ -135,11 +135,11 @@ surface, sky = label/highlight. Don't swap them around per page.
 
 ### Typography
 
-Google Fonts: `Archivo` (with the `wdth` axis 62–125), `DM Serif
-Display`, `Space Mono`.
+Google Fonts: `Archivo` (with the `wdth` axis 62–125), `Inria
+Serif`, `Space Mono`.
 
-- `--serif` (DM Serif Display, roman; replaced Instrument Serif in
-  November 2026): giant display headlines only
+- `--serif` (Inria Serif, roman; replaced DM Serif Display, which had
+  replaced Instrument Serif, in November 2026): giant display headlines only
   (`.display`, `.display--md`, footer wordmark, drawer links).
 - `--sans` (Archivo): everything else. `.statement` (and `--sm`/`--xs`)
   is widened (`font-stretch: 118%`), weight 500, tight negative
@@ -300,6 +300,6 @@ principles rather than any one palette:
 
 If asked to design something new in this project (a new section, a new
 one-off page, a social template, etc.), these are the references to pull
-texture and confidence from — while keeping the current DM Serif Display/
+texture and confidence from — while keeping the current Inria Serif/
 Archivo/Space Mono type pairing and black + orange/blue/sky palette
 documented above.
