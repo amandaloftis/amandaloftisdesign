@@ -21,12 +21,18 @@
   --nav-glass: rgba(47, 47, 47, 0.7);
 
   /* ---- Type ---- */
-  --serif: 'Instrument Serif', Georgia, serif;          /* display headlines */
+  --serif: 'DM Serif Display', Georgia, serif;         /* display headlines */
   --sans: 'Archivo', system-ui, sans-serif;             /* statements, body, UI */
   --mono: 'Space Mono', ui-monospace, 'SF Mono', monospace; /* eyebrows, tags, labels */
 
   /* ---- Space & shape ---- */
   --gutter: clamp(16px, 1.8vw, 24px);
+  /* Page width: content spans at most 80% of the viewport. Below ~900px
+     the 720px floor wins, so phones and tablets keep using the full
+     width minus --gutter. --inline is the resulting side space; the %
+     resolves against the full-width element it's used on. */
+  --page: max(80vw, 720px);
+  --inline: max(var(--gutter), calc((100% - var(--page)) / 2));
   --gap: clamp(12px, 1.6vw, 24px);
   --section: clamp(72px, 10vw, 150px);
   --r-sm: 8px;
@@ -63,8 +69,8 @@ main { padding-top: 64px; } /* clears the floating nav */
   font-family: var(--serif);
   font-weight: 400;
   font-size: clamp(64px, 12vw, 200px);
-  line-height: .86;
-  letter-spacing: -.035em;
+  line-height: .92;
+  letter-spacing: -.025em;
 }
 .display--md { font-size: clamp(52px, 8.4vw, 136px); }
 .display em, .serif { font-family: var(--serif); font-style: italic; font-weight: 400; }
@@ -170,8 +176,8 @@ main { padding-top: 64px; } /* clears the floating nav */
 .nav {
   position: fixed;
   top: 8px;
-  left: var(--gutter);
-  right: var(--gutter);
+  left: var(--inline);
+  right: var(--inline);
   z-index: 50;
   display: flex;
   align-items: center;
@@ -278,7 +284,7 @@ main { padding-top: 64px; } /* clears the floating nav */
 }
 
 /* ---------- Layout ---------- */
-.section { padding: var(--section) var(--gutter) 0; }
+.section { padding: var(--section) var(--inline) 0; }
 .section--tight { padding-top: clamp(40px, 5vw, 72px); }
 .section--last { padding-bottom: var(--section); }
 .stack { display: flex; flex-direction: column; gap: clamp(14px, 1.6vw, 22px); align-items: flex-start; }
@@ -484,7 +490,7 @@ a:hover > .thumb img { transform: scale(1.035); }
 
 /* ---------- Footer ---------- */
 .footer {
-  margin: var(--section) var(--gutter) var(--gutter);
+  margin: var(--section) var(--inline) var(--gutter);
   padding: clamp(28px, 3vw, 44px) clamp(20px, 2.2vw, 32px) clamp(20px, 2vw, 28px);
   border-radius: var(--r-lg);
   background: var(--surface);
