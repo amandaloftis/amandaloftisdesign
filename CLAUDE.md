@@ -148,7 +148,8 @@ Serif`, `Space Mono`.
 - `--sans` (Archivo): everything else. `.statement` (and `--sm`/`--xs`)
   is widened (`font-stretch: 118%`), weight 500, tight negative
   tracking, written as `<b>White lead.</b> sky continuation` (the
-  continuation was gray until Nov 2026). `.caption` follows the same
+  continuation was gray until Nov 2026). Inside `.panel--blue` the whole
+  statement is white, because sky and gray are unreadable on blue. `.caption` follows the same
   white-lead pattern at small size but keeps a gray continuation. `.h3`, `.btn`,
   `.role__title` and `.prose` headings are also widened.
 - `--mono` (Space Mono): small uppercase labels: `.eyebrow`, `.tag`,

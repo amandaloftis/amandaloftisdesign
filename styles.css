@@ -440,6 +440,8 @@ a:hover > .thumb img { transform: scale(1.035); }
 .panel--blue { background: var(--blue); }
 .panel--blue .quote__who span { color: var(--sky); }
 .panel--blue blockquote::before { color: var(--white); }
+/* Sky and gray are both too low-contrast on blue: statements go all-white */
+.panel--blue .statement { color: var(--white); }
 
 /* ---------- Experience rows ---------- */
 .roles { border-top: 1px solid var(--line); }
