@@ -33,6 +33,18 @@ the footer. Don't reintroduce the old studio pages without being asked.
 - Fonts load from Google Fonts via `<link>` in every `<head>`.
 - No build step in the repo: edit a file, refresh the browser.
 
+## Hosting
+
+GitHub Pages, deployed from the `main` branch root (no workflow file;
+GitHub's built-in "pages build and deployment" runs on every push to
+`main`). The `CNAME` file sets the custom domain `www.amandaloftis.io`;
+the bare `amandaloftis.io` redirects to it once DNS points at GitHub
+(apex A/AAAA records → GitHub Pages IPs, `www` CNAME →
+`amandaloftis.github.io`). Without the custom domain the site is at
+`amandaloftis.github.io/amandaloftisdesign/`. All links are relative, so
+the site works at either address. GitHub Pages serves `about.html` at
+`/about`, which keeps the old Framer URLs working.
+
 ## File structure
 
 ```
@@ -42,6 +54,7 @@ projects/<slug>.html       — 25 project pages (slugs match the live site's /pr
 resume.html                — Experience / resume (nav label "Experience")
 process.html               — My process
 about.html                 — About
+CNAME                      — custom domain for GitHub Pages (www.amandaloftis.io); don't delete
 amanda-loftis-resume.pdf   — the "Download resume" file (Amanda's one-page "Director of Product Design" resume, Nov 2026)
 styles.css                 — shared stylesheet
 images/portfolio/*.webp    — every content image, named by its Framer image id
