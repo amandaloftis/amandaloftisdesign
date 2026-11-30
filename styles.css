@@ -73,6 +73,7 @@ main { padding-top: 64px; } /* clears the floating nav */
   letter-spacing: -.025em;
 }
 .display--md { font-size: clamp(52px, 8.4vw, 136px); }
+.display--sm { font-size: clamp(40px, 5.2vw, 84px); line-height: .98; } /* project page titles */
 .display em, .serif { font-family: var(--serif); font-style: italic; font-weight: 400; }
 
 .statement {
@@ -89,7 +90,7 @@ main { padding-top: 64px; } /* clears the floating nav */
 }
 .statement b, .statement strong { color: var(--white); font-weight: 500; }
 .statement--sm { font-size: clamp(20px, 2.2vw, 32px); max-width: 30ch; }
-.statement--xs { font-size: clamp(17px, 1.6vw, 22px); line-height: 1.12; max-width: 36ch; }
+.statement--xs { font-size: clamp(17px, 1.6vw, 22px); line-height: 1.22; max-width: 36ch; }
 
 .eyebrow {
   display: inline-block;

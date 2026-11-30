@@ -80,8 +80,9 @@ the mobile drawer, the footer, and the scroll-reveal script.
    with All / Case Studies / Workshops / Fonts / Print / Branding filter
    buttons. The filter reads and writes the URL hash
    (`projects.html#fonts`), so other pages can deep-link to a category.
-3. **`projects/<slug>.html`**: back link, category chips, serif title,
-   intro statement, hero image on a `.stage`, then the write-up as
+3. **`projects/<slug>.html`**: back link, category chips, serif title
+   (`.display--sm`, the smaller display size used only here), intro
+   statement (`.statement--xs`), hero image on a `.stage`, then the write-up as
    `.prose` (h2/h3/p/ul/ol/hr). Images between paragraphs are
    `.prose-media`: one image full width, consecutive images in a
    `.media-grid`, captions from the live site as `<figcaption>`. Ends
@@ -158,7 +159,7 @@ Serif`, `Space Mono`.
 ### Components (reuse, don't reinvent)
 
 - `.nav` / `.nav-drawer` / `.nav-scrim`: floating pill nav + mobile drawer.
-- `.display`, `.statement`, `.caption`, `.eyebrow`, `.h3`, `.body`, `.text-link`.
+- `.display` (`--md`, `--sm`), `.statement` (`--sm`, `--xs`), `.caption`, `.eyebrow`, `.h3`, `.body`, `.text-link`.
 - `.btn` (orange, auto `↗` arrow; `--sm`, `--ghost`).
 - `.tags`/`.tag` (static outlined labels); `.chips` (outlined link pills).
 - `.panel` (`--dots`, `--blue`, `--line`) with `.panel__num`.
