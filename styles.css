@@ -299,7 +299,8 @@ main { padding-top: 64px; } /* clears the floating nav */
 
 .grid { display: grid; gap: var(--gap); grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); }
 .grid--2 { grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); }
-.grid--3 { grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); }
+/* Three columns at most; wraps to fewer when columns would drop below 340px */
+.grid--3 { grid-template-columns: repeat(auto-fit, minmax(min(100%, max(340px, calc((100% - 2 * var(--gap)) / 3))), 1fr)); }
 .grid--4 { grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); }
 
 /* ---------- Panels (dark rounded cards) ---------- */

@@ -166,6 +166,8 @@ Display`, `Space Mono`.
   `.project-nav` (prev/next).
 - Layout: `.section` (`--tight`), `.stack` (`--center`), `.split` +
   `.split__aside`, `.row-between`, `.grid` (`--2`/`--3`/`--4`).
+  `.grid--3` never goes past three columns (e.g. Process's six step
+  panels stay 3 + 3 on very wide screens).
 
 ## JS behavior
 
