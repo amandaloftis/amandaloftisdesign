@@ -55,6 +55,9 @@ resume.html                — Experience / resume (nav label "Experience")
 process.html               — My process
 about.html                 — About
 CNAME                      — custom domain for GitHub Pages (www.amandaloftis.io); don't delete
+favicon.ico, favicon.png, apple-touch-icon.png — site icon (blue serif "A" with sky outline on a white circle):
+                             .ico has 16/32/48px, .png is 512px, the Apple icon is 180px on black.
+                             Every page links all three in <head> (../ from projects/)
 amanda-loftis-resume.pdf   — the "Download resume" file (Amanda's one-page "Director of Product Design" resume, Nov 2026)
 styles.css                 — shared stylesheet
 images/portfolio/*.webp    — every content image, named by its Framer image id
