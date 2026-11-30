@@ -21,7 +21,7 @@
   --nav-glass: rgba(47, 47, 47, 0.7);
 
   /* ---- Type ---- */
-  --serif: 'DM Serif Display', Georgia, serif;         /* display headlines */
+  --serif: 'Inria Serif', Georgia, serif;              /* display headlines */
   --sans: 'Archivo', system-ui, sans-serif;             /* statements, body, UI */
   --mono: 'Space Mono', ui-monospace, 'SF Mono', monospace; /* eyebrows, tags, labels */
 
