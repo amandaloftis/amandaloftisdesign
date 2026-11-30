@@ -135,10 +135,11 @@ surface, sky = label/highlight. Don't swap them around per page.
 
 ### Typography
 
-Google Fonts: `Archivo` (with the `wdth` axis 62–125), `Instrument
-Serif`, `Space Mono`.
+Google Fonts: `Archivo` (with the `wdth` axis 62–125), `DM Serif
+Display`, `Space Mono`.
 
-- `--serif` (Instrument Serif, roman): giant display headlines only
+- `--serif` (DM Serif Display, roman; replaced Instrument Serif in
+  November 2026): giant display headlines only
   (`.display`, `.display--md`, footer wordmark, drawer links).
 - `--sans` (Archivo): everything else. `.statement` (and `--sm`/`--xs`)
   is widened (`font-stretch: 118%`), weight 500, tight negative
@@ -165,6 +166,8 @@ Serif`, `Space Mono`.
   `.project-nav` (prev/next).
 - Layout: `.section` (`--tight`), `.stack` (`--center`), `.split` +
   `.split__aside`, `.row-between`, `.grid` (`--2`/`--3`/`--4`).
+  `.grid--3` never goes past three columns (e.g. Process's six step
+  panels stay 3 + 3 on very wide screens).
 
 ## JS behavior
 
@@ -203,6 +206,14 @@ hides `.work-card`s by `data-tags`, syncs `location.hash`).
   instead of one-off inline styles.
 - New project pages copy an existing `projects/*.html` shell (same
   `<head>`, nav with `aria-current` on Projects, footer, scripts).
+- **Page width:** content (sections, nav pill and footer) spans at most
+  80% of the viewport, centered. `--page: max(80vw, 720px)` and
+  `--inline` (the side space, never less than `--gutter`) live in
+  `:root`; `.section`, `.nav` and `.footer` use `--inline` for their
+  horizontal padding/offsets. Below ~900px the 720px floor wins, so
+  phones and tablets keep using the full width minus `--gutter`. New
+  full-width blocks should be `.section`s (or use `--inline`) rather
+  than setting their own side padding.
 - Fully fluid layout (`clamp()`, `auto-fit`/`minmax()`, `flex-wrap`).
   **The only fixed `@media` breakpoint is 680px** (nav links ↔ hamburger).
   Don't add other layout breakpoints. Check changes at ~375px, ~768px
@@ -289,6 +300,6 @@ principles rather than any one palette:
 
 If asked to design something new in this project (a new section, a new
 one-off page, a social template, etc.), these are the references to pull
-texture and confidence from — while keeping the current Instrument Serif/
+texture and confidence from — while keeping the current DM Serif Display/
 Archivo/Space Mono type pairing and black + orange/blue/sky palette
 documented above.
