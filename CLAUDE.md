@@ -92,7 +92,7 @@ the mobile drawer, the footer, and the scroll-reveal script.
    resume button, then one section per job (`#mediavine`, `#fluree`,
    `#andmore`, `#elon`: logo, years, title, company link, description,
    highlight images with captions), `#presentations` (photos, talks + "I've also
-   spoken at"), and `#specialty` (4 panels). All Resume images sit in
+   spoken at"), `#specialty` (4 panels), and `#education`. All Resume images sit in
    `.media-grid--2`: at most two columns, and every image cropped to the
    same 3:2 frame (`object-fit: cover`) so they're all one size.
 5. **`process.html`**: intro, process diagrams, 6 numbered step panels,
@@ -194,7 +194,10 @@ hides `.work-card`s by `data-tags`, syncs `location.hash`).
 ## Content notes
 
 - Wording, testimonials, dates and images come from www.amandaloftis.io
-  as of November 2026. A few short section intros were written for this
+  as of November 2026, except the Experience page job titles and
+  descriptions, the Education section and the Home experience-row titles,
+  which follow Amanda's newer resume (`amanda-loftis-resume.pdf`). If they
+  disagree with the live site, the resume PDF wins. A few short section intros were written for this
   design and aren't on the live site; check with Amanda before treating
   them as final: Home "Kind words" ("What it's like…"), "Experience"
   ("Nearly a decade…") and "Learn more" card captions; the Projects
