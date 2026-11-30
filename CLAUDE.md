@@ -42,7 +42,7 @@ projects/<slug>.html       — 25 project pages (slugs match the live site's /pr
 resume.html                — Experience / resume (nav label "Experience")
 process.html               — My process
 about.html                 — About
-amanda-loftis-resume.pdf   — the "Download resume" file (copied from the live site)
+amanda-loftis-resume.pdf   — the "Download resume" file (Amanda's one-page "Director of Product Design" resume, Nov 2026)
 styles.css                 — shared stylesheet
 images/portfolio/*.webp    — every content image, named by its Framer image id
 images/logo.png, avatar.png, Amanda Loftis.png — legacy, unreferenced
@@ -67,8 +67,12 @@ the mobile drawer, the footer, and the scroll-reveal script.
 
 1. **`index.html` (Home)**: giant serif "Amanda Loftis", the tagline
    statement, and category chips linking to `projects.html#<category>`
-   (no hero image; the first featured card is the first image). Then: 6 featured
-   project cards, 3 testimonials (Kenrika Mazuch, Matthew Winger (blue
+   (no hero image; the first featured card is the first image). Then a
+   "See all projects" link (no section intro) over the featured grid
+   (`.work-grid--home`): 8 cards in the markup, at most four columns.
+   Cards 7–8 only show once four columns fit (container query at 1432px,
+   ≈1790px+ viewports), so XL screens get two rows of four and smaller
+   screens show 6. Then 3 testimonials (Kenrika Mazuch, Matthew Winger (blue
    panel), Matt Grisafi), 4 experience rows linking to `resume.html#<job>`,
    3 "Learn more" cards (Presentations / My process / About me), and a
    closing "Let's talk." with the email.
@@ -127,7 +131,7 @@ color is really needed, add a named variable and say so.
 | `--white` | `#FFFFFF` | headlines, bold leads |
 | `--daredevil` | `#FF5B22` | **actions**: `.btn`, nav dot, focus ring, orange glows |
 | `--blue` | `#256AEC` | **active/feature**: active filter, `.panel--blue`, blue glows in `.stage` |
-| `--sky` | `#A8EBFF` | **labels/highlights**: `.eyebrow`, panel numbers, years, quote marks, link underline and hover |
+| `--sky` | `#A8EBFF` | **labels/highlights**: `.eyebrow`, the non-bold part of `.statement`, panel numbers, years, quote marks, link underline and hover |
 | `--daredevil-dim` | `#7C2A0C` | deep orange for gradients |
 
 Keep those roles: orange = do something, blue = selected/featured
@@ -143,8 +147,9 @@ Serif`, `Space Mono`.
   (`.display`, `.display--md`, footer wordmark, drawer links).
 - `--sans` (Archivo): everything else. `.statement` (and `--sm`/`--xs`)
   is widened (`font-stretch: 118%`), weight 500, tight negative
-  tracking, written as `<b>White lead.</b> gray continuation`.
-  `.caption` follows the same pattern at small size. `.h3`, `.btn`,
+  tracking, written as `<b>White lead.</b> sky continuation` (the
+  continuation was gray until Nov 2026). `.caption` follows the same
+  white-lead pattern at small size but keeps a gray continuation. `.h3`, `.btn`,
   `.role__title` and `.prose` headings are also widened.
 - `--mono` (Space Mono): small uppercase labels: `.eyebrow`, `.tag`,
   `.chips`, filters, `.back-link`, years, footer bottom line.
@@ -191,7 +196,7 @@ hides `.work-card`s by `data-tags`, syncs `location.hash`).
 - Wording, testimonials, dates and images come from www.amandaloftis.io
   as of November 2026. A few short section intros were written for this
   design and aren't on the live site; check with Amanda before treating
-  them as final: Home "Featured work", "Kind words", "Experience"
+  them as final: Home "Kind words" ("What it's like…"), "Experience"
   ("Nearly a decade…") and "Learn more" card captions; the Projects
   page intro; and the Resume "Presentations" intro.
 - Alt text: the live site has alt text on only a few images. The rest
@@ -216,7 +221,9 @@ hides `.work-card`s by `data-tags`, syncs `location.hash`).
   than setting their own side padding.
 - Fully fluid layout (`clamp()`, `auto-fit`/`minmax()`, `flex-wrap`).
   **The only fixed `@media` breakpoint is 680px** (nav links ↔ hamburger).
-  Don't add other layout breakpoints. Check changes at ~375px, ~768px
+  Don't add other layout breakpoints. The one size-based exception is the
+  Home featured grid's `@container (min-width: 1432px)` rule that reveals
+  cards 7–8, which Amanda asked for. Check changes at ~375px, ~768px
   and ~1440px, and just above/below 680px when touching the nav. Nothing
   should scroll horizontally (`.prose` uses `overflow-wrap: anywhere`
   for long URLs).

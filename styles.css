@@ -84,7 +84,7 @@ main { padding-top: 64px; } /* clears the floating nav */
   font-size: clamp(26px, 3.3vw, 50px);
   line-height: 1.04;
   letter-spacing: -.03em;
-  color: var(--gray);
+  color: var(--sky);
   max-width: 24ch;
 }
 .statement b, .statement strong { color: var(--white); font-weight: 500; }
@@ -409,6 +409,16 @@ a:hover > .thumb img { transform: scale(1.035); }
 .filters button[aria-pressed="true"] { background: var(--blue); border-color: var(--blue); color: var(--white); }
 .work-grid { display: grid; gap: clamp(32px, 4vw, 56px) var(--gap); grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); }
 .work-card[hidden] { display: none; }
+/* Home featured grid: at most four columns. Cards 7-8 only show once
+   four columns fit (container >= 4 x 340px + 3 x 24px gap, i.e. viewports
+   around 1790px+), so XL screens get two full rows of four and smaller
+   screens keep six. A container query, not a viewport breakpoint, so it
+   tracks the grid's real width. */
+.work-grid--home { container-type: inline-size; grid-template-columns: repeat(auto-fit, minmax(min(100%, max(340px, calc((100% - 3 * var(--gap)) / 4))), 1fr)); }
+.work-grid--home > .work-card:nth-child(n+7) { display: none; }
+@container (min-width: 1432px) {
+  .work-grid--home > .work-card:nth-child(n+7) { display: flex; }
+}
 .work-card .caption b { font-size: 15px; }
 
 /* ---------- Testimonials ---------- */
