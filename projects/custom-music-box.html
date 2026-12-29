@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>How I Made a Custom Music Box for My Toddler — Amanda Loftis</title>
+<meta name="description" content="I built my toddler a screen-free music player she can use entirely on her own to play her favorite songs on repeat.">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="../favicon.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=Inria+Serif:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+<header class="nav">
+  <a class="nav__brand" href="../index.html">Amanda Loftis</a>
+  <div class="nav__right">
+    <nav class="nav__links" aria-label="Main">
+      <a href="../projects.html" aria-current="page">Projects</a>
+      <a href="../resume.html">Experience</a>
+      <a href="../process.html">Process</a>
+      <a href="../about.html">About</a>
+    </nav>
+    <a class="nav__social" href="https://www.linkedin.com/in/amandaloftis/" target="_blank" rel="noopener" aria-label="LinkedIn">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+    </a>
+    <a class="btn btn--sm" href="mailto:amanda@amandaloftis.io">Get in touch</a>
+  </div>
+  <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navDrawer">
+    <span></span><span></span>
+  </button>
+</header>
+
+<div class="nav-drawer" id="navDrawer" aria-hidden="true">
+  <button class="nav-drawer__close" id="navDrawerClose" aria-label="Close menu">&times;</button>
+  <nav class="nav-drawer__links" aria-label="Mobile">
+    <a href="../index.html">Home</a>
+      <a href="../projects.html" aria-current="page">Projects</a>
+      <a href="../resume.html">Experience</a>
+      <a href="../process.html">Process</a>
+      <a href="../about.html">About</a>
+  </nav>
+  <a class="nav-drawer__social" href="https://www.linkedin.com/in/amandaloftis/" target="_blank" rel="noopener" aria-label="LinkedIn">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+  </a>
+</div>
+<div class="nav-scrim" id="navScrim"></div>
+
+<main>
+<section class="section section--tight">
+    <div class="stack reveal">
+      <a class="back-link" href="../projects.html">&larr; See all projects</a>
+      <div class="chips"><a href="../projects.html#case-studies">Case Studies</a></div>
+      <h1 class="display display--sm" style="max-width:20ch">How I Made a Custom Music Box for My Toddler</h1>
+      <p class="statement statement--xs" style="max-width:46ch"><b>I built my toddler a screen-free music player she can use entirely on her own to play her favorite songs on repeat.</b></p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:clamp(32px,4vw,56px)">
+    <div class="stage reveal"><img class="img" src="../images/portfolio/music-box-hero.webp" width="1600" height="901" alt="The finished music box: a carved wooden box with flower cut-outs and a blue button on top, next to a pile of printed song cards – Amanda Loftis Design"></div>
+  </section>
+
+  <section class="section" style="padding-top:clamp(40px,5vw,80px)">
+    <div class="prose">
+      <h2>Inspiration</h2>
+      <p>Like many three-year-olds, my daughter is hyperfixated on a handful of songs that she requests all day, every day. Needless to say, my Spotify Wrapped is absolutely destroyed by the Frozen, Moana, and Mulan soundtracks. To <s>save my sanity</s> give her more autonomy, I wanted to get her a music player that she could fully control and enable her to play her favorite songs as much as she liked. Unfortunately, the music players on the market were either too complicated (too many controls or menus to get stuck in), too screen-focused, or too costly (think TonieBox toys or YotoPlayer cards). This led me down the path of DIY music players and “PhonieBoxes” that both inspired me to create exactly what I wanted for her, and allowed me to get enveloped in a new hobby.</p>
+      <p>My research led me to find dozens of amazing creators that I based my box on, but a few of my favorites are:</p>
+      <ul>
+        <li><a href="https://github.com/TuriSc/grimmboy/tree/master" target="_blank" rel="noopener">Grimmboy</a></li>
+        <li><a href="https://us.tonies.com/" target="_blank" rel="noopener">TonieBox</a></li>
+        <li><a href="https://screen13.neocities.org/blog/mememe/" target="_blank" rel="noopener">Mememe</a></li>
+        <li><a href="https://www.reddit.com/r/phoniebox/" target="_blank" rel="noopener">r/phoniebox</a></li>
+        <li><a href="https://www.instructables.com/Juuke-a-RFID-Music-Player-for-Elderly-and-Kids" target="_blank" rel="noopener">Juuke</a></li>
+      </ul>
+      <p>Now, I can do basic soldering and I’ve refurbished some old Gameboys, but I’ve never done an electronics project of this level of complexity before. I consider myself generally handy though and I’ve made <a href="https://pocketofthread.com/all-of-the-handmade-gifts-i-made-this-christmas-2025/" target="_blank" rel="noopener">plenty of complex things</a> before so how hard can it be? (Famous last words, I know.)</p>
+      <h2>Materials</h2>
+      <ul>
+        <li>Arduino Nano</li>
+        <li>Arduino Nano Screw Terminal Adapter</li>
+        <li>TP4056 Type-C USB 5V 1A 18650 Lithium Battery Charger Module</li>
+        <li>1K White PVC RFID Cards 13.56MHz</li>
+        <li>RFID Kit - Mifare RC522 RF IC Card Sensor Module</li>
+        <li>DF Player Mini</li>
+        <li>8ohm 3w speaker</li>
+        <li>5V boost converter</li>
+        <li>3.7V 2600mAh 18650 Rechargeable Li-ion Battery</li>
+        <li>Battery enclosure</li>
+        <li>Latching power button</li>
+        <li>Momentary button</li>
+        <li>32GB SD card (larger is not better here)</li>
+        <li>Breadboard or perfboard</li>
+        <li>Lots of jumper cables</li>
+        <li>1k resistors</li>
+        <li>A box to house everything</li>
+      </ul>
+      <h2>How it works</h2>
+      <p>The overall experience is simple: Power on the box and wait for the start-up sound to indicate that the DF Player is communicating with the Nano. Tap an assigned card near the RFID-reader’s antennae and listen for the chime to indicate the card was successfully read. The first song on that card should start playing and you can go to the next song by pressing the Next button. Tap a new card to switch playlists. That’s it!</p>
+      <p>For the .ino file, I started with <a href="https://github.com/TuriSc/grimmboy/tree/master" target="_blank" rel="noopener">Grimmboy</a> and made a few modifications, such as:</p>
+      <ul>
+        <li>Adding in a chime sound for feedback when you tap a card</li>
+        <li>Adding the BUSY pin on D5, to detect when songs start and end. (Important for using a Next song button)</li>
+        <li>Assigning each card to a playlist rather than an individual song</li>
+      </ul>
+    </div>
+    <div class="prose-media"><figure class="figure reveal"><img class="img" src="../images/portfolio/music-box-wiring-diagram.webp" width="1556" height="1246" alt="Wiring diagram: the battery feeds a TP4056 charger, power switch and 5V boost converter, which power the RFID reader, Arduino Nano and DF Player; the DF Player drives the speaker – Amanda Loftis Design" loading="lazy" decoding="async"><figcaption>I had Claude draw up a visual since schematics don’t mean much to me yet as a hobbyist. I didn’t end up using a play/pause button or an LED status indicator, but you absolutely could.</figcaption></figure></div>
+
+    <div class="prose">
+      <h2>Installation</h2>
+      <p>I found the enclosure at Hobby Lobby and knew it would be a good size to fit all the components, while also being able to tuck neatly onto our bookshelf. I also thought the flower design would be a neat way to organize the buttons and conceal the speaker holes. I screwed on a set of jewelry box feet for extra flair and used a simple padlock to keep the internals away from curious little hands.</p>
+    </div>
+    <div class="prose-media prose-media--narrow"><figure class="figure reveal"><img class="img" src="../images/portfolio/music-box-speaker-holes.webp" width="1076" height="1508" alt="Close-up of the box front, with a finger pointing to the speaker holes hidden in the center of a carved flower – Amanda Loftis Design" loading="lazy" decoding="async"><figcaption>The flower design was perfect for concealing the speaker holes.</figcaption></figure></div>
+
+    <div class="prose">
+      <p>It was important to me to keep the controls of the box as intuitive as possible, so the top has a single button that skips to the next song. The front has just the speaker and the power button. No play/pause, no additional settings, no menus to navigate. Just tap a card, and hear music. Initially, I screwed a plastic card-holder onto the side of the box so you could slide a card in and leave it there while it played that playlist. Unfortunately, this didn’t work the way I had hoped and the reader ended up failing to detect the card probably 40% of the time, likely due to the additional physical barrier between the antennae inside the box. Instead, I put a cute frog sticker on the side of the box where you tap and then you can put the card on top of the box if you want (although it’s not needed after the initial contact).</p>
+    </div>
+    <div class="prose-media prose-media--narrow"><figure class="figure reveal"><img class="img" src="../images/portfolio/music-box-frog-sticker.webp" width="1600" height="1201" alt="The music box on a work table, showing the blue next-song button on top and the power button on the front – Amanda Loftis Design" loading="lazy" decoding="async"></figure></div>
+
+    <div class="prose">
+      <p>Early-on, I wired up a volume knob, but when I started drilling into my box to place the buttons, I realized that the shaft of my potentiometer was too short to go through the box and connect to the knob, so I decided to scrap the volume controls for now. (Note: I was trying to get this project done in time for Christmas and by this point there wasn’t enough time to order a new potentiometer.)</p>
+      <p>Somehow, I managed to finish this project on Christmas Eve with late-night help from my husband, Hunter, who has every tool imaginable and a keen eye for problem-solving. For example, I did not have a plan for attaching the speaker to the inside of the box and was likely going to just hot glue the sucker on until he came along with his clever ideas.</p>
+    </div>
+    <div class="prose-media prose-media--narrow"><figure class="figure reveal"><img class="img" src="../images/portfolio/music-box-inside.webp" width="1500" height="1999" alt="The music box open, showing the Arduino Nano, breadboard and a tangle of colorful jumper wires inside – Amanda Loftis Design" loading="lazy" decoding="async"></figure></div>
+
+    <div class="prose">
+      <p>For the cards, I just designed the art in Canva, printed them at home, and “laminated” them with packing tape. So far they’ve held up great.</p>
+    </div>
+    <div class="prose-media prose-media--narrow"><figure class="figure reveal"><img class="img" src="../images/portfolio/music-box-cards.webp" width="1600" height="1481" alt="Homemade song cards with soundtrack art for Mulan, Pocahontas, Aladdin, Sesame Street, Frozen and Moana – Amanda Loftis Design" loading="lazy" decoding="async"></figure></div>
+
+    <div class="prose">
+      <h2>Lessons learned</h2>
+      <ol>
+        <li>There are different types of RFID cards. The RC522 module only reads 13.56MHz cards so don’t buy Ultralight or any other types.</li>
+        <li>Buy multiples of every component because there’s a good chance that you’ll get a defective part. This happened to me several times along the way and I was glad I had ordered multi-packs for just about everything. (Specifically, the charging module, DF Players, and batteries.)</li>
+        <li>The DF Player can only read SD cards that are 32GB or less. Silly me thought the 128GB card I had lying around would be more than enough for this project, but it wouldn’t work at all.</li>
+        <li>DF Players are also a little fussy about file formats. Meta data typically has to be removed and files should be named with four-digits like “0001.mp3”. If you’re having issues with your DF Player, there’s a good chance it’s a formatting issue.</li>
+        <li>Every now and then I would describe what I was trying to do to Claude and have it give me a visual wiring diagram to confirm I was wiring things up correctly. If you’re experienced, you probably won’t need this but I found it very helpful.</li>
+      </ol>
+    </div>
+    <div class="prose-media"><figure class="figure reveal"><img class="img" src="../images/portfolio/music-box-volume-diagram.webp" width="1556" height="900" alt="Diagram of how the speaker and a volume knob connect to the DF Player’s SPK1 and SPK2 pins – Amanda Loftis Design" loading="lazy" decoding="async"></figure></div>
+
+    <div class="prose">
+      <ol start="6">
+        <li>For the audio files, you must use mp3s, and while you can buy songs or use a youtube-to-mp3 conversion tool, I found <a href="https://archive.org" target="_blank" rel="noopener">archive.org</a> to be a great resource as well.</li>
+      </ol>
+    </div>
+    <div class="prose-media prose-media--narrow"><figure class="figure reveal"><img class="img" src="../images/portfolio/music-box-finished.webp" width="1076" height="1126" alt="The finished music box on a wooden table, its carved flowers and blue button catching the light – Amanda Loftis Design" loading="lazy" decoding="async"></figure></div>
+
+    <div class="prose">
+      <h2>Next steps</h2>
+      <p>There are still several things I want to do to improve this music box and to make it more resilient to a toddler, such as:</p>
+      <ol>
+        <li>Swapping out the breadboard for a perfboard</li>
+        <li>Flush-mounting the USB-C charging module so it can be charged while closed.</li>
+        <li>Installing the volume knob (The aforementioned toddler doesn’t care for this feature, but everyone else in our household considers this a top-priority.)</li>
+        <li>Replace the DIY washer holding the power button for something more sturdy</li>
+        <li>Reinforce the RFID antennae inside the box for a more consistent connection</li>
+        <li>Possibly adding a headphone jack (See #3).</li>
+        <li>Figure out how to use my 3D printer to make a custom enclosure</li>
+      </ol>
+      <p>Overall, I’m pretty happy with how it turned out (especially given my self-imposed time constraint) and my daughter has been wearing this thing out every single day. It’s so sweet when I hear the start-up chime from another room knowing that she can listen to her own music any time she wants, even if a part of me dies every time I hear “Let It Go.” Maybe if I start now, I can have a portable version ready to go by next Christmas. Wish me luck.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <nav class="project-nav" aria-label="More projects">
+      <a href="sunset-hills-neighborhood-newsletter.html"><span class="eyebrow">&larr; Previous</span><span class="h3">Sunset Hills Neighborhood Newsletter</span></a>
+      <a href="how-hacking-psychology-can-make-you-a-better-usability-tester.html"><span class="eyebrow">Next &rarr;</span><span class="h3">How Hacking Psychology Can Make You a Better Usability Tester</span></a>
+    </nav>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer__top">
+    <div class="stack" style="gap:16px">
+      <div class="footer__word">Amanda Loftis</div>
+      <p class="caption" style="max-width:40ch">Amanda is a <b>product design leader</b> who specializes in applying cognitive behavioral science to UI design.</p>
+      <a class="text-link" href="mailto:amanda@amandaloftis.io">amanda@amandaloftis.io</a>
+    </div>
+    <div class="footer__cols">
+      <div class="footer__col">
+        <span class="eyebrow eyebrow--gray">Pages</span>
+        <a href="../index.html">Home</a>
+        <a href="../projects.html">Projects</a>
+        <a href="../resume.html">Experience</a>
+        <a href="../process.html">Process</a>
+        <a href="../about.html">About</a>
+      </div>
+      <div class="footer__col">
+        <span class="eyebrow eyebrow--gray">Elsewhere</span>
+        <a href="https://www.linkedin.com/in/amandaloftis/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://www.instagram.com/amanda.helene.loftis/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://dribbble.com/amandaloftis" target="_blank" rel="noopener">Dribbble</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <span>Product design leader</span>
+    <span>Greensboro, NC &middot; &copy; 2026</span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var toggle = document.getElementById('navToggle');
+  var drawer = document.getElementById('navDrawer');
+  var scrim = document.getElementById('navScrim');
+  var closeBtn = document.getElementById('navDrawerClose');
+  function openDrawer() {
+    drawer.classList.add('open');
+    scrim.classList.add('open');
+    toggle.setAttribute('aria-expanded', 'true');
+    drawer.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeDrawer() {
+    drawer.classList.remove('open');
+    scrim.classList.remove('open');
+    toggle.setAttribute('aria-expanded', 'false');
+    drawer.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+  }
+  toggle.addEventListener('click', openDrawer);
+  closeBtn.addEventListener('click', closeDrawer);
+  scrim.addEventListener('click', closeDrawer);
+  drawer.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', closeDrawer); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeDrawer(); });
+})();
+</script>
+<script>
+(function () {
+  var els = document.querySelectorAll('.reveal');
+  if (!('IntersectionObserver' in window)) { els.forEach(function (el) { el.classList.add('is-in'); }); return; }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } });
+  }, { rootMargin: '0px 0px -8% 0px' });
+  els.forEach(function (el) { io.observe(el); });
+})();
+</script>
+
+</body>
+</html>

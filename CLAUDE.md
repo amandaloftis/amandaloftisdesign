@@ -50,7 +50,7 @@ the site works at either address. GitHub Pages serves `about.html` at
 ```
 index.html                 — Home
 projects.html              — all projects, filterable by category
-projects/<slug>.html       — 25 project pages (slugs match the live site's /projects/<slug>)
+projects/<slug>.html       — 26 project pages (slugs match the live site's /projects/<slug>, except custom-music-box, which is new)
 resume.html                — Experience / resume (nav label "Experience")
 process.html               — My process
 about.html                 — About
@@ -60,7 +60,7 @@ favicon.ico, favicon.png, apple-touch-icon.png — site icon (blue serif "A" wit
                              Every page links all three in <head> (../ from projects/)
 amanda-loftis-resume.pdf   — the "Download resume" file (Amanda's one-page "Director of Product Design" resume, Nov 2026)
 styles.css                 — shared stylesheet
-images/portfolio/*.webp    — every content image, named by its Framer image id
+images/portfolio/*.webp    — every content image, named by its Framer image id (images added later use descriptive names, e.g. music-box-*.webp)
 images/logo.png, avatar.png, Amanda Loftis.png — legacy, unreferenced
 ```
 
@@ -92,7 +92,7 @@ the mobile drawer, the footer, and the scroll-reveal script.
    panel), Matt Grisafi), 4 experience rows linking to `resume.html#<job>`,
    3 "Learn more" cards (Presentations / My process / About me), and a
    closing "Let's talk." with the email.
-2. **`projects.html`**: all 25 project cards in the live site's order,
+2. **`projects.html`**: all 26 project cards: the custom music box case study (added Dec 2026, from Amanda's Google Doc) first, then the live site's order,
    with All / Case Studies / Workshops / Fonts / Print / Branding filter
    buttons. The filter reads and writes the URL hash
    (`projects.html#fonts`), so other pages can deep-link to a category.
@@ -100,7 +100,8 @@ the mobile drawer, the footer, and the scroll-reveal script.
    (`.display--sm`, the smaller display size used only here), intro
    statement (`.statement--xs`), hero image on a `.stage`, then the write-up as
    `.prose` (h2/h3/p/ul/ol/hr). Images between paragraphs are
-   `.prose-media`: one image full width, consecutive images in a
+   `.prose-media`: one image full width (`.prose-media--narrow` keeps a
+   tall or square photo at the 760px text-column width), consecutive images in a
    `.media-grid`, captions from the live site as `<figcaption>`. Ends
    with previous/next project links (wrap-around, in `projects.html`
    order). Links to other projects are relative (`fluree-nexus.html`);
@@ -220,9 +221,13 @@ hides `.work-card`s by `data-tags`, syncs `location.hash`).
   them as final: Home "Kind words" ("What it's like…"), "Experience"
   ("Nearly a decade…") and "Learn more" card captions; the Projects
   page intro; and the Resume "Presentations" intro.
-- Alt text: the live site has alt text on only a few images. The rest
-  use generic alt text (the project title or caption); improve it when
-  real descriptions are available.
+- Alt text: **every `<img>` has alt text ending in "– Amanda Loftis Design"**
+  (Amanda's request, Dec 2026); keep that suffix on new images. Project
+  card thumbnails use "<Project title> project thumbnail"; images the live
+  site gave no description use "Image from the <Project> project". Those
+  are still generic; replace with real descriptions (keeping the suffix)
+  when available. The music box page and About photos have real
+  descriptions.
 - Social links: LinkedIn `linkedin.com/in/amandaloftis`, Instagram
   `instagram.com/amanda.helene.loftis`, Dribbble `dribbble.com/amandaloftis`.
 
