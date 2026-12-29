@@ -221,9 +221,13 @@ hides `.work-card`s by `data-tags`, syncs `location.hash`).
   them as final: Home "Kind words" ("What it's like…"), "Experience"
   ("Nearly a decade…") and "Learn more" card captions; the Projects
   page intro; and the Resume "Presentations" intro.
-- Alt text: the live site has alt text on only a few images. The rest
-  use generic alt text (the project title or caption); improve it when
-  real descriptions are available.
+- Alt text: **every `<img>` has alt text ending in "– Amanda Loftis Design"**
+  (Amanda's request, Dec 2026); keep that suffix on new images. Project
+  card thumbnails use "<Project title> project thumbnail"; images the live
+  site gave no description use "Image from the <Project> project". Those
+  are still generic; replace with real descriptions (keeping the suffix)
+  when available. The music box page and About photos have real
+  descriptions.
 - Social links: LinkedIn `linkedin.com/in/amandaloftis`, Instagram
   `instagram.com/amanda.helene.loftis`, Dribbble `dribbble.com/amandaloftis`.
 
