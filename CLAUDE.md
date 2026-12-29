@@ -246,7 +246,10 @@ hides `.work-card`s by `data-tags`, syncs `location.hash`).
   full-width blocks should be `.section`s (or use `--inline`) rather
   than setting their own side padding.
 - Fully fluid layout (`clamp()`, `auto-fit`/`minmax()`, `flex-wrap`).
-  **The only fixed `@media` breakpoint is 680px** (nav links ↔ hamburger).
+  **The only fixed `@media` breakpoint is 680px** (nav links ↔ hamburger,
+  plus the "Phone text sizes" block that bumps body copy to 18px in write-ups,
+  captions to 15px and mono labels to 12.5px on phones; desktop sizes are
+  separate, so change both when resizing text).
   Don't add other layout breakpoints. The one size-based exception is the
   Home featured grid's `@container (min-width: 1432px)` rule that reveals
   cards 7–8, which Amanda asked for. Check changes at ~375px, ~768px
